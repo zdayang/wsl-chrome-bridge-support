@@ -60,7 +60,7 @@ curl http://127.0.0.1:9222/json/version
 
 The paid package exists for users who want this setup packaged, documented, and integrated with Codex and Claude Code Skill instructions.
 
-## Aha Moment Test
+## Quick Post-Install Test
 
 After installation, ask your AI coding tool:
 
