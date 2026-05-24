@@ -1,0 +1,56 @@
+name: Install help
+description: Get help installing WSL Chrome Bridge
+title: "Install help: "
+labels: ["install-help"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this template for WSL Chrome Bridge install issues. Do not paste passwords, cookies, tokens, or private browsing data.
+  - type: input
+    id: windows_version
+    attributes:
+      label: Windows version
+      placeholder: "Windows 10 / Windows 11, build if known"
+    validations:
+      required: true
+  - type: input
+    id: wsl_version
+    attributes:
+      label: WSL version
+      placeholder: "Output of: wsl.exe --version"
+    validations:
+      required: true
+  - type: dropdown
+    id: ai_tool
+    attributes:
+      label: AI tool
+      options:
+        - Codex
+        - Claude Code
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: endpoint_test
+    attributes:
+      label: Chrome endpoint test
+      description: Paste the result of testing the Chrome debug endpoint from WSL.
+      value: |
+        curl http://127.0.0.1:9222/json/version
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include exact errors and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Relevant config, with secrets removed
+      description: Paste only relevant Codex or Claude Code MCP config. Remove tokens, private paths you do not want public, and secrets.
+    validations:
+      required: false
